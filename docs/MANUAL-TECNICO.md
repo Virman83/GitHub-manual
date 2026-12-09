@@ -226,6 +226,8 @@ Fuente: [Sintaxis de escritura y formato](https://docs.github.com/es/get-started
 
 # Capítulo 6. Commits e historial
 
+![Editor de archivos y controles para registrar cambios](https://docs.github.com/assets/cb-47646/images/help/repository/edit-file-edit-button.png)
+
 Un commit registra una instantánea del contenido preparado. Un buen commit es pequeño, coherente y descriptivo.
 
 Ejemplos recomendados:
@@ -306,6 +308,8 @@ Fuente: [Administrar releases](https://docs.github.com/en/repositories/releasing
 
 # Capítulo 9. GitHub Desktop y CLI
 
+![Interfaz de GitHub Desktop con repositorio, rama y acciones principales](https://docs.github.com/assets/cb-54160/images/help/desktop/explore-github-desktop.png)
+
 **GitHub Desktop** ofrece una interfaz gráfica para clonar, cambiar de rama, revisar diferencias, crear commits y sincronizar. Descarga: https://desktop.github.com/
 
 Flujo Desktop:
@@ -335,6 +339,8 @@ gh release create v1.0.0
 ~~~
 
 # Capítulo 10. Forks, colaboración y permisos
+
+![Comparación de ramas y Pull Request](https://docs.github.com/assets/cb-34097/images/help/pull_requests/pull-request-compare-pull-request.png)
 
 Un fork es una copia alojada bajo otra cuenta. Se utiliza para contribuir a proyectos donde no tenemos permiso de escritura o para mantener una variante independiente.
 
@@ -468,6 +474,8 @@ Fuente: [Inicio rápido de Actions](https://docs.github.com/en/actions/get-start
 
 # Capítulo 14. Seguridad de repositorios
 
+![Accesos a Security y Settings en la navegación del repositorio](https://docs.github.com/assets/cb-51267/images/help/repository/repo-tabs-issues-global-nav-update.png)
+
 - Activa 2FA y métodos de recuperación.
 - No guardes secretos en el repositorio.
 - Utiliza .gitignore para excluir .env, claves y artefactos locales.
@@ -507,6 +515,8 @@ Las opciones disponibles dependen del plan, del tipo de repositorio y de la pol�
 
 # Capítulo 16. API, Webhooks e integraciones
 
+![Punto de entrada a las funciones de automatización del repositorio](https://docs.github.com/assets/cb-12958/images/help/repository/actions-tab-global-nav-update.png)
+
 La REST API y GraphQL API permiten automatizar la consulta y gestión de repositorios, Issues, PR, releases y otros recursos.
 
 - REST: https://docs.github.com/en/rest
@@ -518,6 +528,8 @@ Para scripts personales, utiliza tokens fine-grained con permisos mínimos y alm
 No registres tokens en logs ni los incluyas en ejemplos ejecutables.
 
 # Capítulo 17. Límites y decisiones de arquitectura
+
+![Menú Code del repositorio para acceder a archivos, clonado y descarga](https://docs.github.com/assets/cb-13128/images/help/repository/code-button.png)
 
 Git está optimizado para texto y cambios versionables. No es un sistema general de almacenamiento de grandes binarios ni una copia de seguridad integral.
 
@@ -531,6 +543,8 @@ Git está optimizado para texto y cambios versionables. No es un sistema general
 Fuente: [Git LFS](https://git-lfs.com/).
 
 # Capítulo 18. Lista de comprobación para una publicación
+
+![Acceso a Releases en la página de un repositorio](https://docs.github.com/assets/cb-90524/images/help/releases/release-link.png)
 
 Antes de publicar una versión:
 
