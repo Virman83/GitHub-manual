@@ -7,6 +7,7 @@ on:
     paths:
       - "README.md"
       - "docs/**"
+      - "assets/visual/**"
       - ".github/workflows/generar-pdf.yml"
 
 permissions:
@@ -19,15 +20,22 @@ jobs:
       - name: Obtener repositorio
         uses: actions/checkout@v6
 
-      - name: Instalar Pandoc y XeLaTeX
+      - name: Instalar Pandoc, XeLaTeX y conversor SVG
         run: |
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-lang-spanish texlive-fonts-recommended
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-spanish texlive-fonts-recommended librsvg2-bin
+
+      - name: Convertir diagramas SVG a PNG para XeLaTeX
+        run: |
+          for archivo in assets/visual/*.svg; do
+            rsvg-convert "$archivo" -o "${archivo%.svg}.png"
+          done
+          sed -i 's/\.svg)/.png)/g' docs/CAPTURAS-ANOTADAS.md
 
       - name: Crear carpeta de salida
         run: mkdir -p dist
 
-      - name: Generar PDF
+      - name: Generar PDF A4 con índice
         run: |
           pandoc \
             README.md \
@@ -46,6 +54,7 @@ jobs:
             docs/CAPTURAS-ANOTADAS.md \
             docs/GLOSARIO-Y-FUENTES.md \
             --from=gfm \
+            --resource-path=.:docs:assets/visual \
             --toc \
             --number-sections \
             --metadata title="Manual técnico de GitHub" \
