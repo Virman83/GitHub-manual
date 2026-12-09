@@ -35,6 +35,11 @@
 | SSH | Protocolo de autenticación y transporte mediante claves. |
 | CI/CD | Integración continua y entrega/despliegue continuo. |
 | CODEOWNERS | Archivo que define responsables de revisión por rutas. |
+| Ruleset | Conjunto de reglas que controla cómo se modifican ramas o etiquetas. |
+| Copilot | Asistente de programación integrado en el flujo de GitHub. |
+| Agente de programación | Herramienta que puede planificar y ejecutar tareas de desarrollo con permisos acotados. |
+| Monorepositorio | Repositorio único que contiene varios componentes o proyectos relacionados. |
+| SBOM | Inventario de componentes de software y sus dependencias. |
 
 ## Fuentes oficiales
 
@@ -54,6 +59,11 @@
 - [GitHub CLI](https://cli.github.com/)
 - [Git LFS](https://git-lfs.com/)
 - [GitHub Skills](https://skills.github.com/)
+- [GitHub Copilot: descripción general](https://docs.github.com/en/copilot/get-started/about-github-copilot)
+- [Agente de programación de Copilot](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent)
+- [Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
+- [Reglas disponibles en rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets)
+- [CODEOWNERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 
 ## Sobre las capturas
 
