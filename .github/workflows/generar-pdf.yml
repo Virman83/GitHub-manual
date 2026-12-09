@@ -1,0 +1,66 @@
+name: Generar PDF del manual
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "docs/**"
+      - ".github/workflows/generar-pdf.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener repositorio
+        uses: actions/checkout@v6
+
+      - name: Instalar Pandoc y XeLaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-spanish texlive-fonts-recommended
+
+      - name: Crear carpeta de salida
+        run: mkdir -p dist
+
+      - name: Generar PDF
+        run: |
+          pandoc \
+            README.md \
+            docs/MANUAL-TECNICO.md \
+            docs/PROCEDIMIENTOS.md \
+            docs/GIT-Y-TERMINAL.md \
+            docs/COLABORACION.md \
+            docs/AUTOMATIZACION.md \
+            docs/SEGURIDAD-ADMINISTRACION.md \
+            docs/UNITY-Y-PYTHON.md \
+            docs/RESOLUCION-PROBLEMAS.md \
+            docs/EJERCICIOS.md \
+            docs/PROYECTO-PRACTICO.md \
+            docs/COPILOT-Y-AGENTES.md \
+            docs/ADMINISTRACION-ESCALA.md \
+            docs/CAPTURAS-ANOTADAS.md \
+            docs/GLOSARIO-Y-FUENTES.md \
+            --from=gfm \
+            --toc \
+            --number-sections \
+            --metadata title="Manual técnico de GitHub" \
+            --metadata author="Manual comunitario en español" \
+            --metadata lang=es \
+            -V papersize=a4 \
+            -V geometry:margin=22mm \
+            -V fontsize=10pt \
+            --pdf-engine=xelatex \
+            -o dist/Manual-tecnico-GitHub-es.pdf
+
+      - name: Publicar PDF como artefacto descargable
+        uses: actions/upload-artifact@v6
+        with:
+          name: manual-tecnico-github-es
+          path: dist/Manual-tecnico-GitHub-es.pdf
+          if-no-files-found: error
+          retention-days: 90
