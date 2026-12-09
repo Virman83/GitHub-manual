@@ -15,6 +15,8 @@ En los ejemplos se utiliza un repositorio ficticio llamado curso-github. Sustitu
 
 # Capítulo 1. Git, GitHub y control de versiones
 
+![Vista de navegación de un repositorio GitHub](https://docs.github.com/assets/cb-51267/images/help/repository/repo-tabs-issues-global-nav-update.png)
+
 ![Logotipo de GitHub](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
 
 **Git** es un sistema distribuido de control de versiones. Mantiene un historial local de instantáneas (commits), permite comparar cambios y trabajar con ramas. **GitHub** aloja repositorios Git y añade colaboración, revisión, automatización, gestión de trabajo y seguridad.
